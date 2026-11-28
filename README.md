@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hola, soy Iván Parzajuk 👋
 
-<!--
-**ivanparza/ivanparza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de software especializado en el desarrollo de aplicaciones móviles y web con **React Native, React y TypeScript**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Stack Tecnológico
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,git,docker" alt="Tech Stack" />
+</p>
+
+---
+
+### 📫 Contacto
+
+* **LinkedIn:** [linkedin.com/in/ivan-parzajuk](https://linkedin.com/in/ivan-parzajuk)
+* **Email:** ivanparza@gmail.com
